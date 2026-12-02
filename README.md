@@ -124,3 +124,4 @@ Precedence order: **built-in defaults < `config.json` < `.env` / shell env vars 
 - **`No resume files found in ./data/resume`**: Place your `.pdf`, `.doc`, or `.docx` resume in `./data/resume/`, set `RESUME_PATH` in `.env`, or pass `--no-attach`.
 - **`Attachment not found`**: Check the path in `RESUME_PATH` (`.env`) or `template.attachments` (`config.json`).
 # personal_mailer
+# personal_mailer

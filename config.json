@@ -1,0 +1,88 @@
+{
+  "mode": "smtp",
+  "fallback_mode": "",
+  "api": {
+    "url": "https://refine-dashboard-qxpf.onrender.com/api/v1/senttomail",
+    "timeout": 60,
+    "headers": {}
+  },
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "security": "ssl",
+    "username": "",
+    "password_env": "SMTP_PASSWORD",
+    "from_name": "",
+    "from_email": "",
+    "reply_to": "",
+    "timeout": 30
+  },
+  "csv": {
+    "path": "./data/dec_02_2026.csv",
+    "date_column_format": "Date_%Y-%m-%d",
+    "status_style": "detailed",
+    "tracking_columns": true
+  },
+  "template": {
+    "directory": "./templates",
+    "default": "default",
+    "name_mode": "full",
+    "attachments": [
+      "./data/resume"
+    ]
+  },
+  "send": {
+    "start_index": 5,
+    "count": 60,
+    "cc_enabled": true,
+    "daily_limit": 450,
+    "delay": 2.0,
+    "jitter": 1.5,
+    "retries": 1,
+    "retry_backoff": 3.0,
+    "include_sent": false
+  },
+  "ignore_emails": [
+    "careers@antino.com",
+    "swapna.tambe@datamatics.com",
+    "neema.pawar@vinove.com",
+    "simarpreet.kaur@thewitslab.com",
+    "prachi.goswami@peoplestaff.in",
+    "m.furquan@sibitalent.com",
+    "smk@davidadamsongroup.com",
+    "info@trufflesystems.in"
+  ],
+  "suppression_file": "./suppression.txt",
+  "non_human_names": [
+    "09117704414",
+    "admin",
+    "apply",
+    "as00828811",
+    "career",
+    "careers",
+    "contact",
+    "cru6",
+    "easemyform",
+    "exe",
+    "ext",
+    "hello",
+    "hiring",
+    "hr",
+    "hr2",
+    "hre",
+    "hrm",
+    "info",
+    "it",
+    "jobs",
+    "mail",
+    "nextstepassociate",
+    "recruiter",
+    "recruitment",
+    "resolentrpo",
+    "support",
+    "talent",
+    "team",
+    "work"
+  ],
+  "log_file": "./mailer.log"
+}

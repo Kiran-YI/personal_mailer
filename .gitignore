@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & generated previews
+mailer.log
+*.log
+preview/
+
+# Temp & Python artifacts
+*.tmp
+*.bak
+__pycache__/
+*.py[cod]
+.venv/
+venv/

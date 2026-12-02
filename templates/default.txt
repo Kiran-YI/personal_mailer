@@ -1,0 +1,49 @@
+{{greeting}}
+
+My name is Kiran Kuyate, and I am a Software Engineer (Full Stack) with 3 years of experience building and delivering production applications in startups, both Indian and international. I am interested in Full-Stack, backend (Python and Node.js) software engineering roles where I can contribute to scalable systems and end-to-end product development, including backend, frontend, client interaction, and cloud technologies.
+
+I have attached my updated resume for your reference. Below are my profile links for further details:
+
+  - Portfolio: https://kiran-kuyate-portfolio.vercel.app
+  - Resume: https://drive.google.com/file/d/1mm5Vc_YtjPn2vLuG0LKR-gop-59VKJst/view?usp=sharing
+  - Cover letter: https://docs.google.com/document/d/10fxqczpEU01lfc_ElSbF1-eIIEbk_2-jQhR6HGHvQmw/edit?usp=sharing
+  - Last Work Details: https://docs.google.com/document/d/1QL99oTRj8ad_5lBK_31GEeCH_8V8T-5CSKNcvRIMhsY/edit?usp=sharing (request for access will be accepted) due to privacy consent; may be private
+  - GitHub: https://github.com/kirankuyate2157
+  - LinkedIn: https://www.linkedin.com/in/kirankuyate
+  - Email: kiranrkuyate2021@gmail.com
+  - Mobile/WhatsApp: +91 7083418824
+
+I hold a Bachelor's degree in Computer Science and Engineering - 2024 and have expertise in:
+
+Technical Skills:
+  - Full-Stack Development: MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js, Electron.js, Python frameworks
+  - Backend Technologies: Node.js, FastAPI, Flask, Django, Spring Boot
+  - Frontend Technologies: React.js, CSS, animation UI, Tailwind CSS, Bootstrap, Material-UI, Shadcn UI, Apache Echart, ApexChart, Figma
+  - Database & Cloud: PostgreSQL, MySQL, MongoDB, Firebase, AWS (S3, EC2, EBS), Appwrite
+  - DevOps & CI/CD: Docker, Git, GitHub Actions, Gitea, CICD, Terraform
+  - Other Technologies: Kafka (basics), RabbitMQ, Redis, Celery, GraphQL, REST APIs
+  - Programming Languages: JavaScript, Python, Java, C++, SQL
+
+Experience & Background:
+  - Current Role: Software Engineer (Full Stack) at NeoSoft (Feb 2026 - Present)
+  - Last role: Associate Application Developer (Full Stack dev) at Yugaantar Innovations (Indian Startup) (July 2024 - Jan 2026)
+  - Previous Internships:
+      - SearchIn (Indian Startup): Full Stack Developer Intern
+      - Greenie Web (International Startup): Software Developer Intern (Team Lead) - Developed Electron.js-based Green Energy Optimization Desktop platform
+  - Projects: Developed/contributed to 5+ major projects live, 28+ personal, including:
+      - PMS Software for Pangulf Technologies company's all-in-one software new feature, AI integrations (React, Django)
+      - Prima Farmfoods Delivery Ecosystem from Scratch to Live (Playstore App: https://play.google.com/store/apps/details?id=com.primafarmindia)
+      - Skill India Exam & evidence - Prima Competency Platform from Scratch to Live
+      - AI Supervisor, CCTV or industrial tracking and detection report generation and monitoring platform
+      - YI Mitra - RAG + LLM Knowledge base Assistant platform (https://yimitra.tailb0908.ts.net , https://yimitra.com)
+      - E-commerce Dropshipping & Vendor Ecosystem with Shopify Store
+      - Green Energy Resource Optimization App (Electron.js, Express.js, AI Algorithms)
+
+Beyond my technical expertise, I have led multicultural teams, collaborated on complex projects, and architecture design and contributed to open-source and community-driven initiatives. I am passionate about delivering scalable software solutions that solve real-world problems.
+
+I would love the opportunity to discuss how my skills and experience align with {{company_vision}}. I'm looking forward to hearing back from you.
+
+Thank you for your time and consideration.
+
+Thankful,
+Kiran Kuyate

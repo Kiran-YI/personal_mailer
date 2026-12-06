@@ -125,7 +125,7 @@ DEFAULT_SUBJECT = " Application for Full Software Stack  | 3+ YOE | Immediate Jo
 
 DEFAULT_TEXT = """{{greeting}}
 
-My name is Kiran Kuyate, and I am a Software Engineer (Full Stack) with 3 years of experience building and delivering production applications in startups, both Indian and international. I am interested in Full-Stack, backend (Python and Node.js) software engineering roles where I can contribute to scalable systems and end-to-end product development, including backend, frontend, client interaction, and cloud technologies.
+My name is Kiran Kuyate, and I am a Software Engineer (Full Stack) with 3+ years of experience building and delivering production applications in startups, both Indian and international. I am interested in Full-Stack, backend (Python and Node.js) software engineering roles where I can contribute to scalable systems and end-to-end product development, including backend, frontend, client interaction, and cloud technologies.
 
 I have attached my updated resume for your reference. Below are my profile links for further details:
 
@@ -148,6 +148,8 @@ Technical Skills:
   - DevOps & CI/CD: Docker, Git, GitHub Actions, Gitea, CICD, Terraform
   - Other Technologies: Kafka (basics), RabbitMQ, Redis, Celery, GraphQL, REST APIs
   - Programming Languages: JavaScript, Python, Java, C++, SQL
+  - AI & ML: OpenAI API, LangChain, LLMs, RAG, Pinecone, Weaviate, ChromaDB
+  - Other Skills: Agile Methodologies, Team Leadership, Project Management, Problem Solving, Communication, AI based Solutions
 
 Experience & Background:
   - Current Role: Software Engineer (Full Stack) at NeoSoft (Feb 2026 - Present)
@@ -187,6 +189,7 @@ DEFAULT_HTML = """<div dir="ltr" style="font-family:Arial,sans-serif;font-size:1
 <li><b>LinkedIn</b>: <a href="https://www.linkedin.com/in/kirankuyate" target="_blank">LinkedIn Profile</a></li>
 <li><b>Email:</b> <a href="mailto:kiranrkuyate2021@gmail.com" target="_blank">kiranrkuyate2021@gmail.com</a></li>
 <li><b>Mobile/WhatsApp</b>: +91 7083418824</li>
+<li> notice period: Immediate Joiner </li>
 </ul>
 <p>I hold a <b>Bachelor&rsquo;s degree in Computer Science and Engineering</b> <b>- 2024 </b>and have expertise in:</p>
 <h3><b>Technical Skills:</b></h3>
@@ -198,6 +201,8 @@ DEFAULT_HTML = """<div dir="ltr" style="font-family:Arial,sans-serif;font-size:1
 <li><b>DevOps &amp; CI/CD:</b> Docker, Git, GitHub Actions, Gitea, CICD,&nbsp;Terraform</li>
 <li><b>Other Technologies:</b> Kafka (basics), RabbitMQ, Redis, Celery, GraphQL, REST APIs</li>
 <li><b>Programming Languages:</b> JavaScript, Python, Java, C++, SQL</li>
+<li><b>AI &amp; ML:</b> OpenAI API, LangChain, LLMs, RAG, Pinecone, Weaviate, ChromaDB</li>
+<li><b>Other Skills:</b> Agile Methodologies, Team Leadership, Project Management, Problem Solving, Communication, AI based Solutions </li>
 </ul>
 <h3><b>Experience &amp; Background:</b></h3>
 <ul>

@@ -1,6 +1,6 @@
 {{greeting}}
 
-My name is Kiran Kuyate, and I am a Software Engineer (Full Stack) with 3 years of experience building and delivering production applications in startups, both Indian and international. I am interested in Full-Stack, backend (Python and Node.js) software engineering roles where I can contribute to scalable systems and end-to-end product development, including backend, frontend, client interaction, and cloud technologies.
+My name is Kiran Kuyate, and I am a Software Engineer (Full Stack) with 3+ years of experience building and delivering production applications in startups, both Indian and international. I am interested in Full-Stack, backend (Python and Node.js) software engineering roles where I can contribute to scalable systems and end-to-end product development, including backend, frontend, client interaction, and cloud technologies.
 
 I have attached my updated resume for your reference. Below are my profile links for further details:
 
@@ -16,13 +16,15 @@ I have attached my updated resume for your reference. Below are my profile links
 I hold a Bachelor's degree in Computer Science and Engineering - 2024 and have expertise in:
 
 Technical Skills:
-  - Full-Stack Development: MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js, Electron.js, Python frameworks
+  - Full-Stack Development: Python frameworks, MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js, Electron.js,
   - Backend Technologies: Node.js, FastAPI, Flask, Django, Spring Boot
   - Frontend Technologies: React.js, CSS, animation UI, Tailwind CSS, Bootstrap, Material-UI, Shadcn UI, Apache Echart, ApexChart, Figma
   - Database & Cloud: PostgreSQL, MySQL, MongoDB, Firebase, AWS (S3, EC2, EBS), Appwrite
   - DevOps & CI/CD: Docker, Git, GitHub Actions, Gitea, CICD, Terraform
   - Other Technologies: Kafka (basics), RabbitMQ, Redis, Celery, GraphQL, REST APIs
   - Programming Languages: JavaScript, Python, Java, C++, SQL
+  - AI & ML: OpenAI API, LangChain, LLMs, RAG, Pinecone, Weaviate, ChromaDB
+  - Other Skills: Agile Methodologies, Team Leadership, Project Management, Problem Solving, Communication, AI based Solutions
 
 Experience & Background:
   - Current Role: Software Engineer (Full Stack) at NeoSoft (Feb 2026 - Present)
